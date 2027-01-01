@@ -14,7 +14,7 @@ Free, practical **backend engineering** tutorials, using NestJS. Videos are
 explained in **Khmer** with **English** technical terms, and each one has its own
 example project.
 
-> **Status:** the examples for Videos 01 to 06 are ready. No video is published yet,
+> **Status:** the examples for Videos 01 to 07 are ready. No video is published yet,
 > and the other examples are not implemented.
 
 ## Learning objectives
@@ -72,7 +72,7 @@ Details and learning outcomes are in the [content roadmap](docs/content-roadmap.
 | # | Tutorial | Example | Status |
 |---|---|---|---|
 | 06 | [How to Design REST API Pagination](docs/videos/06-rest-api-pagination/README.md) | [code](examples/06-rest-api-pagination/README.md) | Verified |
-| 07 | [Understanding Database Relationships](docs/videos/07-database-relationships/README.md) | [code](examples/07-database-relationships/README.md) | Planned |
+| 07 | [Understanding Database Relationships](docs/videos/07-database-relationships/README.md) | [code](examples/07-database-relationships/README.md) | Verified |
 | 08 | [Prisma Transactions Explained](docs/videos/08-prisma-transactions/README.md) | [code](examples/08-prisma-transactions/README.md) | Planned |
 
 ### Series 3 — Practical Backend Development
@@ -112,7 +112,7 @@ npx prisma generate     # only if the example uses Prisma
 npm run start:dev
 ```
 
-Only the examples for Videos 01 to 06 are implemented so far.
+Only the examples for Videos 01 to 07 are implemented so far.
 
 ## Related courses
 

@@ -1,0 +1,47 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Student {
+  id          Int          @id @default(autoincrement())
+  name        String
+  profile     Profile? // one-to-one
+  enrollments Enrollment[]
+}
+
+model Profile {
+  id        Int     @id @default(autoincrement())
+  phone     String
+  studentId Int     @unique // UNIQUE makes it one-to-one
+  student   Student @relation(fields: [studentId], references: [id], onDelete: Cascade)
+}
+
+model Lecturer {
+  id      Int      @id @default(autoincrement())
+  name    String
+  courses Course[] // one-to-many
+}
+
+model Course {
+  id          Int          @id @default(autoincrement())
+  title       String       @unique
+  lecturerId  Int
+  lecturer    Lecturer     @relation(fields: [lecturerId], references: [id], onDelete: Restrict)
+  enrollments Enrollment[]
+}
+
+// The table in the middle of many-to-many
+model Enrollment {
+  studentId  Int
+  courseId   Int
+  enrolledAt DateTime @default(now())
+  student    Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  course     Course   @relation(fields: [courseId], references: [id], onDelete: Restrict)
+
+  @@id([studentId, courseId]) // one enrollment per student per course
+}
