@@ -14,8 +14,8 @@ Free, practical **backend engineering** tutorials, using NestJS. Videos are
 explained in **Khmer** with **English** technical terms, and each one has its own
 example project.
 
-> **Status:** repository foundation only. No video is published and no example
-> is implemented yet.
+> **Status:** the example for Video 01 is ready. No video is published yet, and
+> the other examples are not implemented.
 
 ## Learning objectives
 
@@ -61,7 +61,7 @@ Details and learning outcomes are in the [content roadmap](docs/content-roadmap.
 
 | # | Tutorial | Example | Status |
 |---|---|---|---|
-| 01 | [How Dependency Injection Works in NestJS](docs/videos/01-dependency-injection/README.md) | [code](examples/01-dependency-injection/README.md) | Planned |
+| 01 | [How Dependency Injection Works in NestJS](docs/videos/01-dependency-injection/README.md) | [code](examples/01-dependency-injection/README.md) | Verified |
 | 02 | [Understanding NestJS Modules and Module Boundaries](docs/videos/02-nestjs-modules/README.md) | [code](examples/02-nestjs-modules/README.md) | Planned |
 | 03 | [What Happens When an HTTP Request Reaches NestJS?](docs/videos/03-request-lifecycle/README.md) | [code](examples/03-request-lifecycle/README.md) | Planned |
 | 04 | [Understanding Pipes and Validation](docs/videos/04-pipes-and-validation/README.md) | [code](examples/04-pipes-and-validation/README.md) | Planned |
@@ -112,7 +112,7 @@ npx prisma generate     # only if the example uses Prisma
 npm run start:dev
 ```
 
-These commands do not work yet for any example, because none is implemented.
+Only Video 01's example is implemented so far.
 
 ## Related courses
 

@@ -1,0 +1,39 @@
+{
+  "name": "01-dependency-injection",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "plain:coupled": "node plain-ts/1-tightly-coupled.ts",
+    "plain:injected": "node plain-ts/2-constructor-injection.ts",
+    "plain:container": "node plain-ts/3-simple-container.ts",
+    "build": "nest build",
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p plain-ts/tsconfig.json",
+    "lint": "oxlint --type-aware src plain-ts",
+    "test": "vitest run",
+    "start": "nest start",
+    "start:dev": "nest start --watch",
+    "start:prod": "node dist/main.js"
+  },
+  "dependencies": {
+    "@nestjs/common": "^12.7.6",
+    "@nestjs/core": "^12.7.6",
+    "@nestjs/platform-express": "^12.7.6",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^12.1.0",
+    "@nestjs/testing": "^12.7.6",
+    "@types/node": "^24.19.5",
+    "oxlint": "^1.100.0",
+    "oxlint-tsgolint": "^7.1.2000",
+    "typescript": "~6.0.3",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

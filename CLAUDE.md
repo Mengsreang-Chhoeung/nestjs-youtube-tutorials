@@ -29,7 +29,9 @@ Explain a term the first time it appears.
 - **Videos:** Khmer explanation with English technical terminology. Keep terms
   such as *dependency injection*, *middleware*, and *transaction* in English;
   explain them in Khmer. Do not invent Khmer translations for them.
-- **Repository documentation, code, comments, and commit messages:** English.
+- **Repository documentation (including lesson READMEs), code, comments,
+  diagrams, and commit messages:** English, in plain words that a non-native
+  reader can follow.
 - Use the same term for the same thing across videos, docs, and code.
 
 ## Product boundaries
@@ -109,10 +111,13 @@ README.md                      public entry point
 CLAUDE.md                      this guideline
 docs/content-roadmap.md        approved videos, outcomes, boundaries
 docs/production-standard.md    production and teaching standard
-docs/videos/NN-slug/           README.md, storyboard.md, assets/
+docs/videos/NN-slug/README.md  the one student-facing lesson document
 examples/NN-slug/              one independent project per video
 ```
 
+- Diagrams are Mermaid code blocks inside the lesson README. No separate
+  storyboard, terminology, or video description files. See
+  [Lesson README structure](docs/production-standard.md#lesson-readme-structure).
 - `NN-slug` is identical under `docs/videos/` and `examples/`.
 - [docs/content-roadmap.md](docs/content-roadmap.md) is the source of truth for
   video numbers and titles.

@@ -6,10 +6,9 @@ videos are in the [content roadmap](content-roadmap.md).
 
 ## Language
 
-- Explanations are spoken in **Khmer**.
-- Technical terminology stays in **English**.
-- On-screen text, diagrams, code, and documentation are in English.
-- Define each term in Khmer the first time it is used.
+- Videos are spoken in **Khmer** with **English** technical terminology.
+- Lesson READMEs, diagrams, code, and other documentation are in **English**.
+- Define each term the first time it is used.
 
 ## Duration
 
@@ -57,7 +56,10 @@ assignment.
 - Introduce a flow, relationship, or comparison with a diagram, not a paragraph.
 - One idea per diagram, normally 2–6 elements.
 - Readable on a phone screen.
-- Keep editable sources in the video's `assets/` folder, preferably SVG.
+- Write diagrams as Mermaid code blocks in the lesson README. Do not keep
+  separate or exported copies.
+- Add a diagram only where it improves understanding, and match its names to
+  the code.
 - Use only assets you made or are licensed to use.
 
 ## Practical implementation
@@ -72,22 +74,44 @@ assignment.
 Cover mistakes beginners actually make. For each: what it looks like, why it is
 a problem, and how to fix it.
 
+## Lesson README structure
+
+Each tutorial has **one** student-facing document:
+`docs/videos/NN-slug/README.md`. There are no separate storyboard, terminology,
+or video description files.
+
+Write for Cambodian beginners and junior developers: plain English with short
+sentences, concise, and readable without watching the video. Aim for about
+1,200 words, including code and diagrams.
+
+| Section | Stage | Content |
+|---|---|---|
+| Overview | Problem | The problem, the topic, and prerequisites |
+| Learning Objectives | | What the student will understand |
+| Concept Explanation | Concept | Step by step, general concept before NestJS, including trade-offs |
+| How It Works | Visualize | Mermaid diagrams |
+| Code Example | Demonstrate | Relative link to the example and what to observe |
+| Terminology | | Technical terms with clear, simple definitions |
+| Common Mistakes | Evaluate | What happens, why, and the fix |
+| Recap | Recap | Key lessons and one practice task |
+
+[Video 01](videos/01-dependency-injection/README.md) is the reference. Until a
+lesson is written, its README stays a short placeholder.
+
 ## Required deliverables per video
 
 | Deliverable | Location |
 |---|---|
-| Video overview: outcome, prerequisites, practice task, links | `docs/videos/NN-slug/README.md` |
-| Storyboard following the six stages | `docs/videos/NN-slug/storyboard.md` |
-| Diagrams | `docs/videos/NN-slug/assets/` |
+| Lesson README | `docs/videos/NN-slug/README.md` |
 | Runnable example with `package.json`, lockfile, `.nvmrc`, README | `examples/NN-slug/` |
 | `.env.example` and `docker-compose.yml`, if needed | `examples/NN-slug/` |
-| Recorded video, thumbnail, YouTube description with chapters and repository link | YouTube |
+| Recorded video, thumbnail, description with chapters and repository link | YouTube |
 
 ## Status values
 
-`Planned` → `Storyboarding` → `Building` → `Verified` → `Published`
+`Planned` → `Drafting` → `Verified` → `Published`
 
-Each video's README records its current status.
+The table in the [main README](../README.md) records each status.
 
 ## Technical verification checklist
 
@@ -104,7 +128,7 @@ Run on a fresh clone or a clean copy of the example folder.
 - [ ] No imports or config reaching outside the example folder.
 - [ ] `.env.example` lists every required variable, with no real values.
 - [ ] No secrets in code, history, diagrams, or screenshots.
-- [ ] Code snippets in docs and storyboard match the example.
+- [ ] Code snippets and diagrams in the lesson README match the example.
 
 ## Publishing readiness checklist
 
@@ -119,4 +143,4 @@ Run on a fresh clone or a clean copy of the example folder.
 - [ ] Paid-cohort boundary test in [CLAUDE.md](../CLAUDE.md) passes.
 - [ ] Practice task is included.
 - [ ] Description has chapters and a link to the example.
-- [ ] Video link added to the video README and status set to `Published`.
+- [ ] Video link added to the lesson README and status set to `Published`.
