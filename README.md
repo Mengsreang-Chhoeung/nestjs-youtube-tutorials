@@ -14,7 +14,7 @@ Free, practical **backend engineering** tutorials, using NestJS. Videos are
 explained in **Khmer** with **English** technical terms, and each one has its own
 example project.
 
-> **Status:** the examples for Videos 01 to 08 are ready. No video is published yet,
+> **Status:** the examples for Videos 01 to 09 are ready. No video is published yet,
 > and the other examples are not implemented.
 
 ## Learning objectives
@@ -79,7 +79,7 @@ Details and learning outcomes are in the [content roadmap](docs/content-roadmap.
 
 | # | Tutorial | Example | Status |
 |---|---|---|---|
-| 09 | [How to Upload Files to S3-Compatible Storage](docs/videos/09-s3-file-upload/README.md) | [code](examples/09-s3-file-upload/README.md) | Planned |
+| 09 | [How to Upload Files to S3-Compatible Storage](docs/videos/09-s3-file-upload/README.md) | [code](examples/09-s3-file-upload/README.md) | Verified |
 | 10 | [How JWT Authentication Works](docs/videos/10-jwt-authentication/README.md) | [code](examples/10-jwt-authentication/README.md) | Planned |
 | 11 | [Unit Testing NestJS Services with Vitest](docs/videos/11-nestjs-vitest/README.md) | [code](examples/11-nestjs-vitest/README.md) | Planned |
 | 12 | [How to Handle Errors in NestJS](docs/videos/12-error-handling/README.md) | [code](examples/12-error-handling/README.md) | Planned |
@@ -112,7 +112,7 @@ npx prisma generate     # only if the example uses Prisma
 npm run start:dev
 ```
 
-Only the examples for Videos 01 to 08 are implemented so far.
+Only the examples for Videos 01 to 09 are implemented so far.
 
 ## Related courses
 

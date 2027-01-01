@@ -1,0 +1,13 @@
+services:
+  storage:
+    image: chrislusf/seaweedfs:4.48
+    environment:
+      AWS_ACCESS_KEY_ID: demo
+      AWS_SECRET_ACCESS_KEY: demo-secret-key # local teaching storage only
+      S3_BUCKET: avatars # created on startup
+    ports:
+      - '127.0.0.1:8333:8333'
+    healthcheck:
+      test: ['CMD', 'wget', '-q', '-O', '/dev/null', 'http://127.0.0.1:8333/healthz']
+      interval: 2s
+      retries: 30
