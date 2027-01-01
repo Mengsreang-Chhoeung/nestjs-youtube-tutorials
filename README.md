@@ -14,7 +14,7 @@ Free, practical **backend engineering** tutorials, using NestJS. Videos are
 explained in **Khmer** with **English** technical terms, and each one has its own
 example project.
 
-> **Status:** the examples for Videos 01 to 04 are ready. No video is published yet,
+> **Status:** the examples for Videos 01 to 05 are ready. No video is published yet,
 > and the other examples are not implemented.
 
 ## Learning objectives
@@ -65,7 +65,7 @@ Details and learning outcomes are in the [content roadmap](docs/content-roadmap.
 | 02 | [Understanding NestJS Modules and Module Boundaries](docs/videos/02-nestjs-modules/README.md) | [code](examples/02-nestjs-modules/README.md) | Verified |
 | 03 | [What Happens When an HTTP Request Reaches NestJS?](docs/videos/03-request-lifecycle/README.md) | [code](examples/03-request-lifecycle/README.md) | Verified |
 | 04 | [Understanding Pipes and Validation](docs/videos/04-pipes-and-validation/README.md) | [code](examples/04-pipes-and-validation/README.md) | Verified |
-| 05 | [Guards vs Interceptors vs Middleware](docs/videos/05-guards-interceptors-middleware/README.md) | [code](examples/05-guards-interceptors-middleware/README.md) | Planned |
+| 05 | [Guards vs Interceptors vs Middleware](docs/videos/05-guards-interceptors-middleware/README.md) | [code](examples/05-guards-interceptors-middleware/README.md) | Verified |
 
 ### Series 2 — Backend Fundamentals
 
@@ -112,7 +112,7 @@ npx prisma generate     # only if the example uses Prisma
 npm run start:dev
 ```
 
-Only the examples for Videos 01 to 04 are implemented so far.
+Only the examples for Videos 01 to 05 are implemented so far.
 
 ## Related courses
 
