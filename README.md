@@ -14,8 +14,7 @@ Free, practical **backend engineering** tutorials, using NestJS. Videos are
 explained in **Khmer** with **English** technical terms, and each one has its own
 example project.
 
-> **Status:** the examples for Videos 01 to 14 are ready. No video is published yet,
-> and the other examples are not implemented.
+> **Status:** the examples for all 15 videos are ready. No video is published yet.
 
 ## Learning objectives
 
@@ -95,7 +94,7 @@ Details and learning outcomes are in the [content roadmap](docs/content-roadmap.
 
 | # | Tutorial | Example | Status |
 |---|---|---|---|
-| 15 | [Using AI to Understand and Review Backend Architecture](docs/videos/15-ai-backend-architecture/README.md) | [code](examples/15-ai-backend-architecture/README.md) | Planned |
+| 15 | [Using AI to Understand and Review Backend Architecture](docs/videos/15-ai-backend-architecture/README.md) | [code](examples/15-ai-backend-architecture/README.md) | Verified |
 
 ## Running an example
 
@@ -112,7 +111,7 @@ npx prisma generate     # only if the example uses Prisma
 npm run start:dev
 ```
 
-Only the examples for Videos 01 to 14 are implemented so far.
+All 15 examples are implemented.
 
 ## Related courses
 
