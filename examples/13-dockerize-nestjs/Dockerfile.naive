@@ -1,0 +1,7 @@
+# The first attempt. It works, and has problems. Do not use it.
+FROM node:24
+WORKDIR /app
+COPY . .
+RUN npm ci
+RUN npm run build
+CMD ["npm", "run", "start:prod"]

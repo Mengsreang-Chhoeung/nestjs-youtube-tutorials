@@ -14,7 +14,7 @@ Free, practical **backend engineering** tutorials, using NestJS. Videos are
 explained in **Khmer** with **English** technical terms, and each one has its own
 example project.
 
-> **Status:** the examples for Videos 01 to 12 are ready. No video is published yet,
+> **Status:** the examples for Videos 01 to 13 are ready. No video is published yet,
 > and the other examples are not implemented.
 
 ## Learning objectives
@@ -88,7 +88,7 @@ Details and learning outcomes are in the [content roadmap](docs/content-roadmap.
 
 | # | Tutorial | Example | Status |
 |---|---|---|---|
-| 13 | [Dockerize a NestJS Application](docs/videos/13-dockerize-nestjs/README.md) | [code](examples/13-dockerize-nestjs/README.md) | Planned |
+| 13 | [Dockerize a NestJS Application](docs/videos/13-dockerize-nestjs/README.md) | [code](examples/13-dockerize-nestjs/README.md) | Verified |
 | 14 | [How to Configure a Backend Application for Production](docs/videos/14-production-configuration/README.md) | [code](examples/14-production-configuration/README.md) | Planned |
 
 ### Series 5 — Modern Backend Development
@@ -112,7 +112,7 @@ npx prisma generate     # only if the example uses Prisma
 npm run start:dev
 ```
 
-Only the examples for Videos 01 to 12 are implemented so far.
+Only the examples for Videos 01 to 13 are implemented so far.
 
 ## Related courses
 

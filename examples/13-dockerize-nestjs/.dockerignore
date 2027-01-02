@@ -1,0 +1,7 @@
+# Never send these to Docker
+.env
+.env.*
+node_modules
+dist
+.git
+*.log
